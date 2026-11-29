@@ -50,8 +50,17 @@ class Television:
     def get_power(self):
         return self.__status
 
+    def get_mute(self):
+        return self.__muted
+
     def get_channel(self):
         return self.__channel
+
+    def get_volume(self):
+        if self.__muted:
+            return Television.MIN_VOLUME
+        else:
+            return self.__volume
 
     def __str__(self):
         if self.__muted:
