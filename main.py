@@ -1,6 +1,5 @@
 from logic import *
 from PyQt6.QtWidgets import QApplication
-from logic import *
 
 def main():
     application = QApplication([])

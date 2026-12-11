@@ -94,12 +94,9 @@ class Television:
 
     def get_volume(self) -> int:
         """
-        Returns the volume of the television (Minimum volume if muted).
+        Returns the volume of the television (Will show volume without mute).
         """
-        if self.__muted:
-            return Television.MIN_VOLUME
-        else:
-            return self.__volume
+        return self.__volume
 
     def __str__(self) -> str:
         """

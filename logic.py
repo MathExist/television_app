@@ -79,9 +79,6 @@ class Logic(QMainWindow, Ui_MainWindow):
         else:
             self.channel_photo.setPixmap(QPixmap("assets/channels/black_image.jpg"))
 
-        # volume
-        self.volume_slider.setValue(self.tv.get_volume())
-
         # buttons on/off
         self.mute_button.setEnabled(on)
         self.volume_up_button.setEnabled(on)
@@ -89,3 +86,8 @@ class Logic(QMainWindow, Ui_MainWindow):
         self.channel_up_button.setEnabled(on)
         self.channel_down_button.setEnabled(on)
         self.volume_slider.setEnabled(on)
+
+        # volume slider
+        self.volume_slider.setValue(self.tv.get_volume())
+        if self.tv.get_mute():
+            self.volume_slider.setEnabled(False)
