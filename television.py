@@ -77,30 +77,40 @@ class Television:
     def get_power(self) -> bool:
         """
         Returns false if the television is off and true if it's on.
+        Returns:
+            bool: If the television is on or off.
         """
         return self.__status
 
     def get_mute(self) -> bool:
         """
         Return false if the television is muted and true if it's unmuted.
+        Returns:
+            bool: If the television is muted or not.
         """
         return self.__muted
 
     def get_channel(self) -> int:
         """
         Returns the current channel of the television.
+        Returns:
+            int: The current channel.
         """
         return self.__channel
 
     def get_volume(self) -> int:
         """
         Returns the volume of the television (Will show volume without mute).
+        Returns:
+            int: The volume disregarding mute.
         """
         return self.__volume
 
     def __str__(self) -> str:
         """
         Return a description of the television state, displaying its power status, volume, and channel.
+        Returns:
+            str: String with the information of power status, volume, and channel.
         """
         if self.__muted:
             return f'Power = {self.__status}, Channel = {self.__channel}, Volume = {Television.MIN_VOLUME}'

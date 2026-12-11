@@ -1,7 +1,10 @@
 from logic import *
 from PyQt6.QtWidgets import QApplication
 
-def main():
+def main() -> None:
+    """
+    Create the application and display the television window.
+    """
     application = QApplication([])
     window = Logic()
     window.show()
